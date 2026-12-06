@@ -1,5 +1,26 @@
 # Nisme AI — Full-Stack Video Translation
 
+## Overview
+
+Nisme AI is an open-source pipeline for AI video dubbing and translation, built to make YouTube/TikTok content accessible in under-served languages, starting with Uzbek.
+
+**Pipeline:** video (file or URL) → Whisper transcription → translation → segment-synced ElevenLabs dubbing → optional burned-in subtitles.
+
+**Features**
+- Upload a video or paste a YouTube/TikTok URL (via `yt-dlp`)
+- Segment-based synchronized dubbing
+- Real-time progress over WebSocket, with polling fallback
+- Optional Redis job store, rate limiting, and API-key auth
+- One-command deploy with Docker, Railway, or Render
+
+**Supported languages:** Uzbek, English, Turkish, Russian, Chinese, Japanese, Korean
+
+**Why this project?** Commercial dubbing tools focus on major languages and handle Uzbek poorly. Nisme AI aims to be an open, reusable reference pipeline for low-resource languages.
+
+**Status:** early-stage MVP. Contributions are welcome. See the Uzbek quick-start below to run it locally.
+
+**License:** MIT
+
 Video → Whisper transkripsiya → tarjima → ElevenLabs sinxron dublyaj → (ixtiyoriy) subtitr.
 
 **Frontend** (`frontend/index.html`) + **FastAPI backend** birga ishlaydi.
